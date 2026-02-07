@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <img src="./images/image1.avif" alt="Background" class="background-image">
+    <div class="background-overlay"></div>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="18" stroke="white" stroke-width="3"/>
+                    <path d="M15 20 L25 15 L25 25 Z" fill="white"/>
+                </svg>
+                <span>ARCADE</span>
+            </div>
+            <nav class="nav">
+                <a href="#products">Products</a>
+                <a href="#sale">On Sale</a>
+                <a href="#contact">Contact Us</a>
+            </nav>
+            <div class="header-actions">
+                <button class="login-btn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="10" cy="7" r="4" stroke="white" stroke-width="2"/>
+                        <path d="M4 18C4 14 6.5 12 10 12C13.5 12 16 14 16 18" stroke="white" stroke-width="2"/>
+                    </svg>
+                    Log In
+                </button>
+                <button class="cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 2L7 6M17 2L19 6M3 6H21L19 20H5L3 6Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-card">
+                    <p class="hero-subtitle">Power up your game</p>
+                    <h1 class="hero-title">CYBER KID<br>INFINITE</h1>
+                    <p class="hero-description">Now Available on PC & Console</p>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-card">
+                        <img src="./images/Cyber copy.avif" alt="Cyber Kid" class="cyber-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="chat-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="white"/>
+                <circle cx="8" cy="11" r="1.5" fill="#7C3AED"/>
+                <circle cx="16" cy="11" r="1.5" fill="#7C3AED"/>
+                <path d="M8 15C8 15 10 17 12 17C14 17 16 15 16 15" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+        </button>
+    </main>
+
+    <section class="best-sellers">
+         <div class="container">
+           <div class="slider">
+       
+                <input type="radio" name="slide" id="s1" checked>
+                <input type="radio" name="slide" id="s2">
+          
+                <div class="slider-window">
+                  <div class="slider-track">
+                    <div class="product">
+                        <span class="sale">SALE</span>
+                        <img src="./images/imigi1.avif">
+                        <h3>Spartan Mechanical Keyboard</h3>
+                        <p><del>$44.99</del> $40.49</p>
+                        <button>Add to Cart</button>
+                    </div>
+          
+                    <div class="product">
+                        <span class="sale">SALE</span>
+                        <img src="./images/imigi2.avif">
+                        <h3>Raptor</h3>
+                        <p><del>$29.99</del> $26.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+          
+                    <div class="product">
+                        <img src="./images/imigi3.avif">
+                        <h3>Wave</h3>
+                        <p>$29.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+          
+                    <div class="product">
+                        <img src="./images/imigi4.avif">
+                        <h3>Wave Gen RX</h3>
+                        <p>$579.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <span class="sale">SALE</span>
+                        <img src="./images/imigi5.avif">
+                        <h3>Mach Gaming Chair</h3>
+                        <p><del>$129.99</del> $116.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product">
+                        <img src="./images/imigi6.avif">
+                        <h3>X-2 Wireless Mouse</h3>
+                        <p>$24.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+                  </div>
+                </div>  
+                <label for="s1" class="arrow left">‹</label>
+                <label for="s2" class="arrow right">›</label>
+           </div>
+         </div>
+    </section>
+
+    <section class="categories">
+        <div class="container1">
+          <h2 class="section-title">SHOP BY CATEGORY</h2>
+      
+          <div class="categories-grid">
+            <a href="#" class="category-card">
+              <img src="./images/imimigi1.jpg 5x" alt="Consoles">
+              <span class="category-name">Consoles</span>
+            </a>
+      
+            <a href="#" class="category-card">
+              <img src="./images/imimigi2.jpg 5x" alt="Accessories">
+              <span class="category-name">Accessories</span>
+            </a>
+      
+            <a href="#" class="category-card">
+              <img src="./images/imimigi3.jpg 5x" alt="Controllers">
+              <span class="category-name">Controllers</span>
+            </a>
+          </div>
+        </div>
+    </section>
+
+     <section class="deals">
+        <div class="deals-container">
+            <div class="deal-box">
+                <span class="deal-label">THIS WEEK'S DEALS</span>
+                <h2>10%</h2>
+                <p>off all games</p>
+                <a href="#" class="deal-btn">Shop Now</a>
+            </div>
+            <div class="games">
+                <div class="game-card">
+                    <img src="./images/Kira.avif" alt="Kira">
+                    <div class="game-card-content">
+                        <div class="game-title">Kira</div>
+                        <div class="game-subtitle">And the Fading Islands</div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="./images/Dead at Last.avif" alt="Dead at Last">
+                    <div class="game-card-content">
+                        <div class="game-title">DEAD AT LAST</div>
+                        <div class="game-subtitle">A ROUND WALL PRODUCTION</div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="./images/Chronosplit.avif" alt="Chronosplit">
+                    <div class="game-card-content">
+                        <div class="game-title">CHRONOSPLIT</div>
+                        <div class="game-subtitle">CARDS</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="best-sellers1">
+         <div class="container1">
+           <div class="slider1">
+       
+                <input type="radio" name="slide" id="s1" checked>
+                <input type="radio" name="slide" id="s2">
+          
+                <div class="slider-window1">
+                  <div class="slider-track1">
+                    <div class="product1">
+                        <img src="./images/image2.avif">
+                        <h3>L503 Headset</h3>
+                        <p>$26.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+          
+                    <div class="product1">
+                        <img src="./images/image3.avif">
+                        <h3>Echo Headset</h3>
+                        <p>$39.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+          
+                    <div class="product1">
+                        <img src="./images/image4.avif">
+                        <h3>Impact Gaming Chair</h3>
+                        <p>$159.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+          
+                    <div class="product1">
+                        <img src="./images/image5.avif">
+                        <h3>Mach Gaming Chair</h3>
+                        <p>$129.99</p>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>  
+           </div>
+         </div>
+    </section>
+    <section class="promo-parallax" id="promoParallax">
+        <div class="promo-overlay"></div>
+        <div class="promo-content">
+            <h2>SPEND & SAVE</h2>
+            <p>Save 20% when you spend more than $125</p>
+            <a href="#" class="promo-btn">Shop Now</a>
+        </div>
+    </section>
+    <div class="spacer">Keep Scrolling ↓</div>
+    <div class="spacer">More Content</div>
+
+    <script>
+        const promoSection = document.getElementById('promoParallax');
+        function handleScroll() {
+            const rect = promoSection.getBoundingClientRect();
+            const windowHeight = window.innerHeight;
+            if (rect.top < windowHeight && rect.bottom > 0) {
+                const sectionHeight = rect.height;
+                const scrolled = windowHeight - rect.top;
+                const totalScrollDistance = windowHeight + sectionHeight;
+                const progress = Math.max(0, Math.min(1, scrolled / totalScrollDistance));
+                const minZoom = 100;
+                const maxZoom = 300;
+                const currentZoom = minZoom + (progress * (maxZoom - minZoom));
+                const easedProgress = progress < 0.5 
+                    ? 2 * progress * progress 
+                    : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+                
+                const easedZoom = minZoom + (easedProgress * (maxZoom - minZoom));
+                promoSection.style.backgroundSize = `${easedZoom}%`;
+            }
+        }
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    handleScroll();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+        window.addEventListener('resize', handleScroll);
+        handleScroll();
+    </script>
+    <section class="trending-section2">
+        <div class="container2">
+            <div class="trending-header2">
+                <h2>TRENDING GAMES</h2>
+                <a href="#" class="view-all-btn2">View All</a>
+            </div>
+            <div class="carousel-wrapper2">
+                <div class="scroll-hint left2">‹</div>
+                <div class="carousel-container2">
+                    <div class="carousel-track2">
+                        <div class="game-card2">
+                            <span class="sale-badge2">SALE</span>
+                            <div class="card-image-wrapper2">
+                                <div class="card-3d-container2">
+                                    <div class="card-image2">
+                                        <img src="./images/disk1.avif" alt="Dead at Last">
+                                    </div>
+                                </div>
+                                <div class="card-reflection2"></div>
+                            </div>
+                            <div class="card-info2">
+                                <div class="game-title2">Dead at Last</div>
+                                <div class="game-price2">
+                                    <span class="original-price2">$39.99</span>
+                                    <span class="sale-price2">$35.99</span>
+                                </div>
+                                <button class="add-to-cart-btn2">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="game-card2">
+                            <span class="sale-badge2">SALE</span>
+                            <div class="card-image-wrapper2">
+                                <div class="card-3d-container2">
+                                    <div class="card-image2">
+                                        <img src="./images/disk2.avif" alt="Kira and the Fading Islands">
+                                    </div>
+                                </div>
+                                <div class="card-reflection2"></div>
+                            </div>
+                            <div class="card-info2">
+                                <div class="game-title2">Kira and the Fading Islands</div>
+                                <div class="game-price2">
+                                    <span class="original-price2">$39.99</span>
+                                    <span class="sale-price2">$35.99</span>
+                                </div>
+                                <button class="add-to-cart-btn2">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="game-card2">
+                            <div class="card-image-wrapper2">
+                                <div class="card-3d-container2">
+                                    <div class="card-image2">
+                                        <img src="./images/disk3.avif" alt="Ancient Souls">
+                                    </div>
+                                </div>
+                                <div class="card-reflection2"></div>
+                            </div>
+                            <div class="card-info2">
+                                <div class="game-title2">Ancient Souls</div>
+                                <div class="game-price2">
+                                    <span class="sale-price2">$39.99</span>
+                                </div>
+                                <button class="add-to-cart-btn2">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="game-card2">
+                            <span class="sale-badge2">SALE</span>
+                            <div class="card-image-wrapper2">
+                                <div class="card-3d-container2">
+                                    <div class="card-image2">
+                                        <img src="./images/disk4.avif" alt="Ice Dome: Exile">
+                                    </div>
+                                </div>
+                                <div class="card-reflection2"></div>
+                            </div>
+                            <div class="card-info2">
+                                <div class="game-title2">Ice Dome: Exile</div>
+                                <div class="game-price2">
+                                    <span class="original-price2">$39.99</span>
+                                    <span class="sale-price2">$35.99</span>
+                                </div>
+                                <button class="add-to-cart-btn2">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="game-card2">
+                            <div class="card-image-wrapper2">
+                                <div class="card-3d-container2">
+                                    <div class="card-image2">
+                                        <img src="./images/disk5.avif" alt="Chronosplit">
+                                    </div>
+                                </div>
+                                <div class="card-reflection2"></div>
+                            </div>
+                            <div class="card-info2">
+                                <div class="game-title2">Chronosplit</div>
+                                <div class="game-price2">
+                                    <span class="sale-price2">$39.99</span>
+                                </div>
+                                <button class="add-to-cart-btn2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-hint right2">›</div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+</html>
