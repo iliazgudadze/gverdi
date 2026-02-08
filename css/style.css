@@ -746,7 +746,6 @@
 
 .trending-section2 {
   position: relative;
-  bottom: 200vh;
   background-color: #000;
   height: 100%;
   width: 100%;
@@ -757,6 +756,7 @@
   padding: 0 40px;
 }
 .trending-header2 {
+  color: white;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -946,6 +946,178 @@
 .scroll-hint.right2 {
   right: -25px;
 }
+.newsletter {
+  position: relative;
+  min-height: 420px;
+
+  background-image: url("../images/image7.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  background-attachment: fixed; /* 🔥 ესაა მთავარი */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1rem;
+}
+
+.newsletter-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.newsletter-content {
+  position: relative;
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+}
+
+.newsletter-content h2 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.newsletter-content p {
+  font-size: 1rem;
+  opacity: 0.85;
+  margin-bottom: 2.5rem;
+}
+
+.newsletter-form {
+  text-align: left;
+}
+
+.newsletter-form label {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.newsletter-form input[type="email"] {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 30px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.newsletter-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.checkbox input {
+  accent-color: white;
+}
+
+.newsletter-form button {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 0.7rem 2.5rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.game-highlight {
+  position: relative;
+  background: linear-gradient(135deg, #8e5cff, #6a3df0);
+  padding: 8rem 1rem 4rem;
+  display: flex;
+  justify-content: center;
+  height: 100%;
+}
+
+.game-highlight img {
+  align-items: center;
+  margin-top: -190px;
+}
+
+.footer {
+  position: relative;
+  background: #000;
+  color: #fff;
+  padding: 4rem 2rem 2rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4rem;
+}
+
+.footer-col h4 {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li,
+.footer-col p {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 0.8rem;
+}
+
+.logo-col .logo {
+  width: 50px;
+  margin-bottom: 1rem;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 3rem 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.payment-icons,
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.payment-icons img {
+  height: 24px;
+}
+
+.social-icons img {
+  width: 20px;
+  opacity: 0.85;
+  cursor: pointer;
+}
 
 
 
@@ -986,12 +1158,36 @@
 
 
 
+@media (max-width: 940px) {
+  .game-highlight img {
+    width: 200px;
+    margin-top: -120px;
+    width: 100%;
+  }
+}
 
+@media (max-width: 480px) {
+  .game-highlight img {
+    width: 160px;
+    margin-top: -90px;
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .newsletter-content h2 {
+    font-size: 2rem;
+  }
 
+  .newsletter-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-
-
-
+  .newsletter-form button {
+    width: 100%;
+    text-align: center;
+  }
+}
 
 @media (max-width: 1200px) {
   .container2 {
@@ -1319,97 +1515,96 @@
 }
 
 @media (max-width: 1024px) {
-    .hero-content {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-    }
-    
-    .hero-title {
-        font-size: 3.5rem;
-    }
-    
-    .image-title {
-        font-size: 4rem;
-    }
+ .hero-content {
+     grid-template-columns: 1fr;
+     gap: 3rem;
+ }
+ 
+ .hero-title {
+     font-size: 3.5rem;
+ }
+ 
+ .image-title {
+     font-size: 4rem;
+ }
 }
 
 @media (max-width: 768px) {
-    .nav {
-        display: none;
-    }
-    
-    .hero {
-        padding-top: 100px;
-    }
-    
-    .hero-card {
-        padding: 2.5rem 2rem;
-    }
-    
-    .hero-title {
-        font-size: 2.75rem;
-    }
-    
-    .hero-description {
-        font-size: 1.125rem;
-    }
-    
-    .buy-btn {
-        width: 100%;
-        padding: 1rem 2rem;
-    }
-    
-    .image-card {
-        padding: 2rem;
-    }
-    
-    .image-title {
-        font-size: 3rem;
-    }
-    
-    .chat-btn {
-        bottom: 1.5rem;
-        right: 1.5rem;
-        width: 3.5rem;
-        height: 3.5rem;
-    }
+  .nav {
+      display: none;
+  }
+  
+  .hero {
+      padding-top: 100px;
+  }
+  
+  .hero-card {
+      padding: 2.5rem 2rem;
+  }
+  
+  .hero-title {
+      font-size: 2.75rem;
+  }
+  
+  .hero-description {
+      font-size: 1.125rem;
+  }
+  
+  .buy-btn {
+      width: 100%;
+      padding: 1rem 2rem;
+  }
+  
+  .image-card {
+      padding: 2rem;
+  }
+  
+  .image-title {
+      font-size: 3rem;
+  }
+  
+  .chat-btn {
+      bottom: 1.5rem;
+      right: 1.5rem;
+      width: 3.5rem;
+      height: 3.5rem;
+  }
 }
-
 @media (max-width: 480px) {
-    .container {
-        padding: 0 1rem;
-    }
-    
-    .header {
-        padding: 1rem 0;
-    }
-    
-    .logo {
-        font-size: 1.25rem;
-    }
-    
-    .logo svg {
-        width: 32px;
-        height: 32px;
-    }
-    
-    .header-actions {
-        gap: 1rem;
-    }
-    
-    .login-btn span {
-        display: none;
-    }
-    
-    .hero-title {
-        font-size: 2.25rem;
-    }
-    
-    .hero-card {
-        padding: 2rem 1.5rem;
-    }
-    
-    .image-title {
-        font-size: 2.5rem;
-    }
+  .container {
+      padding: 0 1rem;
+  }
+  
+  .header {
+      padding: 1rem 0;
+  }
+  
+  .logo {
+      font-size: 1.25rem;
+  }
+  
+  .logo svg {
+      width: 32px;
+      height: 32px;
+  }
+  
+  .header-actions {
+      gap: 1rem;
+  }
+  
+  .login-btn span {
+      display: none;
+  }
+  
+  .hero-title {
+      font-size: 2.25rem;
+  }
+  
+  .hero-card {
+      padding: 2rem 1.5rem;
+  }
+  
+  .image-title {
+      font-size: 2.5rem;
+  }
 }
